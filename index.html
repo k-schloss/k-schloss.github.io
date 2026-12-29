@@ -45,8 +45,10 @@ nav a:hover{text-decoration:underline}
 nav a[aria-current]{border-bottom-color:var(--ink)}
 nav a:focus-visible{outline-offset:-4px}
 #mode{flex:none;min-height:44px;padding:0 14px;font:600 15px Barlow,sans-serif;color:var(--ink);background:transparent;border:1.5px solid var(--soft);border-radius:4px;cursor:pointer}
-.hello{max-width:min(520px,38vw);padding:clamp(40px,9vw,130px) 0 clamp(30px,7vw,100px)}
-.hello p{font-size:20px}
+.hello{max-width:min(520px,38vw);padding:clamp(40px,6vw,84px) 0 clamp(30px,4vw,56px)}
+dl{margin:0;border-top:1px solid var(--line)}
+dl div{display:grid;grid-template-columns:104px minmax(0,1fr);gap:12px;padding:8px 0;border-bottom:1px solid var(--line)}
+dt{color:var(--soft)}dd{margin:0;font-weight:500}
 .board{position:absolute;top:56px;right:-7vw;width:min(62vw,980px)}
 .go{display:flex;flex-wrap:wrap;gap:12px;margin-top:8px}
 .go a{display:inline-flex;align-items:center;min-height:48px;padding:0 20px;border-radius:4px;border:1.5px solid var(--ink);font-weight:600;text-decoration:none}
@@ -107,8 +109,14 @@ try{if(localStorage.getItem('mode')==='dark')document.documentElement.dataset.mo
  <div class="in">
   <div class="hello stack">
    <h1>Kolbe Schlosser</h1>
-   <p>I’m an electrical engineering student at Notre Dame. I build robots, circuit boards and sensing systems, mostly aimed at medicine and rescue.</p>
-   <p class="soft" style="font-size:17px">Minors in bioengineering and theology. Graduating May 2028. GPA 3.76.</p>
+   <dl>
+    <div><dt>School</dt><dd>University of Notre Dame</dd></div>
+    <div><dt>Major</dt><dd>Electrical Engineering</dd></div>
+    <div><dt>Minors</dt><dd>Bioengineering, Theology</dd></div>
+    <div><dt>Graduation</dt><dd>Expected May 2028</dd></div>
+    <div><dt>GPA</dt><dd>3.76</dd></div>
+    <div><dt>Interests</dt><dd>Robotics, medical technology, human-machine interfaces</dd></div>
+   </dl>
    <div class="go"><a href="#robot">See my work</a><a href="https://www.linkedin.com/in/kolbe-schlosser">LinkedIn</a></div>
   </div>
  </div>
